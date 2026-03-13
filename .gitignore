@@ -1,0 +1,41 @@
+# Dependencies
+vendor/
+
+# Environment & configuration
+.env
+config.php
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Uploaded files
+content/uploads/*
+!content/uploads/.gitkeep
+user/images/*
+!user/images/.gitkeep
+admin/images/*
+!admin/images/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP
+*.log
+error_log
+
+# Composer
+composer.lock
+
+#db
+*.sql
+*.sqlite
